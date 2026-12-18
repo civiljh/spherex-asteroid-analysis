@@ -1,0 +1,396 @@
+{
+  "target": "10",
+  "reference": {
+    "class": "C",
+    "complex": "C-complex",
+    "sources": [
+      "DeMeo et al. 2009 (Bus-DeMeo, 0.45-2.45 um), Appendix: C",
+      "JPL SBDB spec_B (SMASSII, Bus & Binzel 2002): C",
+      "JPL SBDB spec_T (Tholen): C"
+    ],
+    "cross_check_sbdb_field": "spec_B",
+    "basis": "visible + near-infrared taxonomy (Bus-DeMeo)",
+    "sbdb_cross_check": {
+      "spec_B": "C"
+    }
+  },
+  "origin": "OBSERVED",
+  "summary": {
+    "PASS": 7,
+    "FAIL": 0,
+    "INCONCLUSIVE": 2
+  },
+  "analysis_summary": {
+    "solar_analog_calibration": {
+      "applied": true,
+      "reason": null,
+      "n_stars": 14,
+      "max_abs_correction": 0.11570281931571169,
+      "slope_sigma_per_um": {
+        "SWIR": 0.002289740967574337,
+        "MWIR": 0.001413917081249607
+      }
+    },
+    "temporal_correction": "none",
+    "norm_groups": 1,
+    "slope_sys_per_um": 0.0531083391007361,
+    "thermal_status": "OK",
+    "thermal_chi2_red": 5.049288921502589,
+    "diameter_km": 357.28066655744175,
+    "diameter_err_km": 81.37286575665448,
+    "taxonomy_top_class": "C-complex (subclass not determined: C 27%, Cb 18%)",
+    "taxonomy_confidence": "Low",
+    "complex_ranking": [
+      [
+        "C-complex",
+        79.1
+      ],
+      [
+        "X-complex",
+        18.08
+      ],
+      [
+        "T-type",
+        1.28
+      ],
+      [
+        "L-type",
+        0.95
+      ],
+      [
+        "K-type",
+        0.57
+      ]
+    ],
+    "complex_ranking_spectral": [
+      [
+        "C-complex",
+        60.39
+      ],
+      [
+        "X-complex",
+        36.28
+      ],
+      [
+        "K-type",
+        1.34
+      ],
+      [
+        "L-type",
+        1.31
+      ],
+      [
+        "T-type",
+        0.64
+      ]
+    ],
+    "prior": {
+      "albedo": {
+        "pV": 0.058560541801258637,
+        "log10_pv": -1.2323949138450128,
+        "sigma_log10": 0.13314985399279902,
+        "source": "catalogue diameter with current H (IRAS-A-FPA-3-RDR-IMPS-V6.0)"
+      },
+      "orbit_used": true
+    },
+    "statistical_diameter_km": 413.88400080439163,
+    "statistical_diameter_68_km": [
+      299.17101497691493,
+      562.5877667942187
+    ],
+    "thermal_upper_limit_km": null,
+    "spectrum_file": "outputs/10/stage2_spectrum.csv"
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "name": "1-um band detected when supported by the data",
+      "result": "PASS",
+      "evidence": {
+        "status": "NOT_DETECTED",
+        "evidence": [],
+        "centre_um": 0.9144254878956243,
+        "depth": 0.16598671737188442,
+        "depth_err": 0.06401779425533972,
+        "min_detectable_depth": 0.1196936449146574,
+        "typical_band_depth": 0.15775826733928278,
+        "detectable": true,
+        "within_segment": {
+          "evaluable": true,
+          "significant": false,
+          "curvature_sigma": 0.8908121729974007,
+          "vertex_um": 0.968132076287918,
+          "depth": 0.03936134516422207,
+          "depth_err": 0.03989788163821913,
+          "min_detectable_depth": 0.1196936449146574,
+          "n_points": 17,
+          "chi2_red": 0.3656446126468114,
+          "covariance": "full"
+        },
+        "band_expected_for_reference": false
+      },
+      "explanation": "Reference class has no 1-um band: no band claimed (correct)."
+    },
+    {
+      "id": "C2",
+      "name": "2-um band evaluated",
+      "result": "PASS",
+      "evidence": {
+        "status": "NOT_DETECTED",
+        "centre_um": 1.733130471072837,
+        "depth": 0.09758574871044412,
+        "depth_err": 0.08788657680739799,
+        "upper_limit_depth": 0.3612454791326381,
+        "min_detectable_depth": 0.03154607011443807,
+        "typical_band_depth": 0.055681424214759856,
+        "detectable": true,
+        "reason": "not detected; a typical band-bearing asteroid would be detectable here",
+        "within_segment": {
+          "evaluable": true,
+          "significant": false,
+          "curvature_sigma": -1.039534779868097,
+          "vertex_um": null,
+          "depth": 0.0,
+          "depth_err": 0.01051535670481269,
+          "min_detectable_depth": 0.03154607011443807,
+          "n_points": 13,
+          "chi2_red": 0.4709134198695845,
+          "covariance": "full"
+        }
+      },
+      "explanation": "Band II evaluated: NOT_DETECTED; not detected; a typical band-bearing asteroid would be detectable here."
+    },
+    {
+      "id": "C3",
+      "name": "Red slope alone does not cause D-type",
+      "result": "PASS",
+      "evidence": {
+        "top_complex": "C-complex",
+        "band_I_detected": false,
+        "reddened_band_bearing_templates_top_complex": {
+          "S": "S-complex",
+          "Sq": "S-complex",
+          "Sr": "S-complex",
+          "V": "V-type",
+          "Q": "Q-type"
+        },
+        "D_template_control_top_complex": "D-type",
+        "control_recovered": true
+      },
+      "explanation": "Observed spectrum: no D-type driven by slope. Counterfactual: band-bearing templates reddened to D-like slope classified as S->S-complex, Sq->S-complex, Sr->S-complex, V->V-type, Q->Q-type; D template -> D-type."
+    },
+    {
+      "id": "C4",
+      "name": "Observation-time differences detected",
+      "result": "PASS",
+      "evidence": {
+        "n_visits": 21,
+        "n_exposures": 58,
+        "time_span_days": 11.07537311300257,
+        "segments_never_observed_together": [
+          "B1-B2",
+          "B2-B3",
+          "B3-B4",
+          "B4-B5",
+          "B5-B6"
+        ],
+        "n_repeat_bins": 22,
+        "variability": {
+          "tested": true,
+          "p_constant": 0.8292647909739198,
+          "detected": false,
+          "visit_offset_rms_mag": 0.03868338998117298
+        },
+        "warnings": [
+          "Spectrum assembled from 21 visits over 11.08 d (phase angle 16.8-16.9 deg).",
+          "Adjacent spectral segments never observed together (B1-B2, B2-B3, B3-B4, B4-B5, B5-B6): their relative brightness depends on variability between visits.",
+          "Brightness consistent between visits on 22 repeat bins (p = 0.83): no correction applied. Visit-to-visit uncertainty kept in the error covariance: 0.039 mag for the 9 visits linked by repeats to the largest group, 0.10 mag (untested prior) for 12 visits not linked to it (6 of them linked only within smaller groups)."
+        ]
+      },
+      "explanation": "21 visits over 11.08 d detected; segments never observed together: B1-B2, B2-B3, B3-B4, B4-B5, B5-B6; variability tested."
+    },
+    {
+      "id": "C5",
+      "name": "No unsupported rotational correction",
+      "result": "PASS",
+      "evidence": {
+        "correction": "none",
+        "lightcurve_supported": false,
+        "reason": "no significant variability between visits",
+        "without_repeats": {
+          "n_points": 80,
+          "n_repeat_bins": 0,
+          "correction": "none",
+          "reason": "no repeated observations: a rotational correction cannot be constrained",
+          "cross_visit_verified": false
+        },
+        "without_period": {
+          "correction": "none",
+          "reason": "no significant variability between visits"
+        }
+      },
+      "explanation": "Applied correction 'none' meets the support criteria; without repeated observations: 'none' (no repeated observations: a rotational correction cannot be constrained); without rotation period: 'none'."
+    },
+    {
+      "id": "C6",
+      "name": "Confidence decreases when S vs D is not distinguishable",
+      "result": "PASS",
+      "evidence": {
+        "baseline_confidence": "Low",
+        "reported_confidence": "Low",
+        "baseline_s_vs_d": {
+          "delta_deviance_D_minus_S": -7.201144882283984,
+          "distinguished": true,
+          "favoured": "D-type"
+        },
+        "baseline_without_prior": true,
+        "no_1um_region": {
+          "confidence": "Low",
+          "reasons": [
+            "best complex C-complex vs runner-up X-complex: delta score 0.2 (scaled deviance)",
+            "1-um band region (<1.1 um) not covered"
+          ],
+          "s_vs_d": {
+            "delta_deviance_D_minus_S": -2.83203107268956,
+            "distinguished": false,
+            "favoured": "D-type"
+          },
+          "top_complex": "C-complex",
+          "s_d_question_relevant": true
+        },
+        "errors_x4": {
+          "confidence": "Low",
+          "reasons": [
+            "best complex C-complex vs runner-up X-complex: delta score 0.4 (scaled deviance)"
+          ],
+          "s_vs_d": {
+            "delta_deviance_D_minus_S": 3.02075777905412,
+            "distinguished": false,
+            "favoured": "S-complex"
+          }
+        }
+      },
+      "explanation": "Baseline confidence Low (classifier; reported Low); without the 1-um region -> Low; with errors x4 -> Low."
+    },
+    {
+      "id": "C7",
+      "name": "Most probable complex matches the reference",
+      "result": "INCONCLUSIVE",
+      "evidence": {
+        "reference_complex": "C-complex",
+        "reference_class": "C",
+        "top_complex": "C-complex",
+        "top_class": "C-complex (subclass not determined: C 27%, Cb 18%)",
+        "reference_complex_probability": 0.7909794085943228,
+        "reference_complex_rank": 1,
+        "confidence": "Low",
+        "ranking_top5": [
+          [
+            1,
+            "C",
+            26.78
+          ],
+          [
+            2,
+            "Cb",
+            18.21
+          ],
+          [
+            3,
+            "Cg",
+            16.91
+          ],
+          [
+            4,
+            "Ch",
+            12.86
+          ],
+          [
+            5,
+            "Xc",
+            10.56
+          ]
+        ],
+        "deviance_gap_scaled": 2.951272568939114,
+        "distinguished_threshold": 6.0,
+        "saturation_limit": {
+          "n_points": 59,
+          "n_saturated": 5,
+          "fraction": 0.0847457627118644,
+          "limit": 0.2,
+          "saturation_limited": false
+        }
+      },
+      "explanation": "Most probable complex C-complex (79.1%), reference C-complex at rank 1; reference best by deviance; gap to the next complex X-complex: 3.0 (distinguished at >= 6); confidence Low."
+    },
+    {
+      "id": "C8",
+      "name": "No target-specific information in the classifier",
+      "result": "PASS",
+      "evidence": {
+        "files_scanned": [
+          "src/classification",
+          "src/preprocessing",
+          "src/integration/spectrum_analysis.py",
+          "src/extraction",
+          "src/physical"
+        ],
+        "target_specific_code": [],
+        "classify_parameters": [
+          "refl",
+          "value_col",
+          "err_col",
+          "likelihood",
+          "bin_to_reference_grid",
+          "group_col",
+          "slope_sys_per_um",
+          "band_evidence",
+          "slope_mode",
+          "prior"
+        ],
+        "forbidden_parameters": []
+      },
+      "explanation": "No target names, reference taxonomies or validation files in the analysis/classification code."
+    },
+    {
+      "id": "C9",
+      "name": "Most probable class matches the reference class",
+      "result": "INCONCLUSIVE",
+      "evidence": {
+        "reference_class": "C",
+        "top_class": "C",
+        "top_label": "C-complex (subclass not determined: C 27%, Cb 18%)",
+        "ranking_top5": [
+          [
+            1,
+            "C",
+            26.78
+          ],
+          [
+            2,
+            "Cb",
+            18.21
+          ],
+          [
+            3,
+            "Cg",
+            16.91
+          ],
+          [
+            4,
+            "Ch",
+            12.86
+          ],
+          [
+            5,
+            "Xc",
+            10.56
+          ]
+        ],
+        "distinguished_threshold": 10.0,
+        "deviance_gap_scaled": 0.7713683483178038
+      },
+      "explanation": "Most probable class C; reference class first; gap to the next class Cb: 0.8 (distinguished at >= 10)."
+    }
+  ]
+}

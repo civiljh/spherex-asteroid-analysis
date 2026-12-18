@@ -1,0 +1,389 @@
+{
+  "target": "624",
+  "reference": {
+    "class": "D",
+    "complex": "D-type",
+    "sources": [
+      "JPL SBDB spec_T (Tholen): D (not in DeMeo et al. 2009)"
+    ],
+    "cross_check_sbdb_field": "spec_T",
+    "basis": "visible-wavelength taxonomy",
+    "sbdb_cross_check": {
+      "spec_T": "D"
+    }
+  },
+  "origin": "OBSERVED",
+  "summary": {
+    "PASS": 7,
+    "FAIL": 0,
+    "INCONCLUSIVE": 2
+  },
+  "analysis_summary": {
+    "solar_analog_calibration": {
+      "applied": true,
+      "reason": null,
+      "n_stars": 14,
+      "max_abs_correction": 0.09225258603880104,
+      "slope_sigma_per_um": {
+        "SWIR": 0.002289740967574337,
+        "MWIR": 0.001413917081249607
+      }
+    },
+    "temporal_correction": "season_offsets",
+    "norm_groups": 1,
+    "slope_sys_per_um": 0.0866489679069862,
+    "thermal_status": "INSUFFICIENT_THERMAL",
+    "thermal_chi2_red": null,
+    "diameter_km": null,
+    "diameter_err_km": null,
+    "taxonomy_top_class": "D",
+    "taxonomy_confidence": "Low",
+    "complex_ranking": [
+      [
+        "D-type",
+        74.17
+      ],
+      [
+        "T-type",
+        15.47
+      ],
+      [
+        "X-complex",
+        7.1
+      ],
+      [
+        "C-complex",
+        2.56
+      ],
+      [
+        "L-type",
+        0.61
+      ]
+    ],
+    "complex_ranking_spectral": [
+      [
+        "D-type",
+        41.86
+      ],
+      [
+        "T-type",
+        24.9
+      ],
+      [
+        "X-complex",
+        18.74
+      ],
+      [
+        "S-complex",
+        8.68
+      ],
+      [
+        "C-complex",
+        4.01
+      ]
+    ],
+    "prior": {
+      "albedo": {
+        "pV": 0.04117986567573624,
+        "log10_pv": -1.3853150743372609,
+        "sigma_log10": 0.23870140142300392,
+        "source": "catalogue diameter with current H; catalogue albedo 0.025 disagrees by +0.22 dex beyond the population offset (H revision?): uncertainty increased (J.G. Williams 9-90)"
+      },
+      "orbit_used": true
+    },
+    "statistical_diameter_km": 187.126488781358,
+    "statistical_diameter_68_km": [
+      140.48484427818397,
+      246.59177555654463
+    ],
+    "thermal_upper_limit_km": 227.60989584341988,
+    "spectrum_file": "outputs/624/stage2_spectrum.csv"
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "name": "1-um band detected when supported by the data",
+      "result": "PASS",
+      "evidence": {
+        "status": "NOT_DETECTED",
+        "evidence": [],
+        "centre_um": 0.8633359181703114,
+        "depth": 0.176943122814599,
+        "depth_err": 0.06665801791300925,
+        "min_detectable_depth": 0.044626409571417856,
+        "typical_band_depth": 0.1637524680909937,
+        "detectable": true,
+        "within_segment": {
+          "evaluable": true,
+          "significant": false,
+          "curvature_sigma": -0.20236710755031834,
+          "vertex_um": null,
+          "depth": 0.0,
+          "depth_err": 0.014875469857139285,
+          "min_detectable_depth": 0.044626409571417856,
+          "n_points": 25,
+          "chi2_red": 0.5759543375715546,
+          "covariance": "full"
+        },
+        "band_expected_for_reference": false
+      },
+      "explanation": "Reference class has no 1-um band: no band claimed (correct)."
+    },
+    {
+      "id": "C2",
+      "name": "2-um band evaluated",
+      "result": "PASS",
+      "evidence": {
+        "status": "NOT_DETECTED",
+        "centre_um": 1.9919316536575513,
+        "depth": 0.011613900564714674,
+        "depth_err": 0.10010694580884533,
+        "upper_limit_depth": 0.31193473799125065,
+        "min_detectable_depth": 0.300320837426536,
+        "typical_band_depth": 0.05801377956574616,
+        "detectable": false,
+        "reason": "not detected; data not sensitive enough to detect a typical band",
+        "within_segment": {
+          "evaluable": false,
+          "reason": "no segment data"
+        }
+      },
+      "explanation": "Band II evaluated: NOT_DETECTED; not detected; data not sensitive enough to detect a typical band."
+    },
+    {
+      "id": "C3",
+      "name": "Red slope alone does not cause D-type",
+      "result": "PASS",
+      "evidence": {
+        "top_complex": "D-type",
+        "band_I_detected": false,
+        "shape_chi2_D_minus_best_band_bearing": -3.974229635359272,
+        "best_band_bearing_class": "S",
+        "reddened_band_bearing_templates_top_complex": {
+          "S": "S-complex",
+          "Sq": "S-complex",
+          "Sr": "S-complex",
+          "V": "V-type",
+          "Q": "Q-type"
+        },
+        "D_template_control_top_complex": "D-type",
+        "control_recovered": true
+      },
+      "explanation": "Observed spectrum: no D-type driven by slope. Counterfactual: band-bearing templates reddened to D-like slope classified as S->S-complex, Sq->S-complex, Sr->S-complex, V->V-type, Q->Q-type; D template -> D-type."
+    },
+    {
+      "id": "C4",
+      "name": "Observation-time differences detected",
+      "result": "PASS",
+      "evidence": {
+        "n_visits": 21,
+        "n_exposures": 60,
+        "time_span_days": 247.2784097449985,
+        "segments_never_observed_together": [
+          "B1-B2",
+          "B2-B3",
+          "B3-B4",
+          "B4-B5",
+          "B5-B6"
+        ],
+        "n_repeat_bins": 34,
+        "variability": {
+          "tested": true,
+          "p_constant": 0.002168171764095917,
+          "detected": false,
+          "visit_offset_rms_mag": 0.06371468798456886
+        },
+        "warnings": [
+          "Spectrum assembled from 21 visits over 247.28 d (phase angle 10.6-11.3 deg).",
+          "Adjacent spectral segments never observed together (B1-B2, B2-B3, B3-B4, B4-B5, B5-B6): their relative brightness depends on variability between visits.",
+          "Observations span 2 observing seasons (gaps > 30 d): viewing geometry and aspect differ between them, so one brightness offset per season is fitted to the 29 repeat bins that link seasons (season 0: -0.04 +- 0.01 mag); variability is tested within seasons.",
+          "Brightness consistent between visits on 34 repeat bins (p = 0.0022): no correction applied. Visit-to-visit uncertainty kept in the error covariance: 0.064 mag for the 4 visits linked by repeats to the largest group, 0.10 mag (untested prior) for 17 visits not linked to it (14 of them linked only within smaller groups)."
+        ]
+      },
+      "explanation": "21 visits over 247.28 d detected; segments never observed together: B1-B2, B2-B3, B3-B4, B4-B5, B5-B6; variability tested."
+    },
+    {
+      "id": "C5",
+      "name": "No unsupported rotational correction",
+      "result": "PASS",
+      "evidence": {
+        "correction": "season_offsets",
+        "lightcurve_supported": false,
+        "reason": "no significant variability between visits within observing seasons",
+        "without_repeats": {
+          "n_points": 66,
+          "n_repeat_bins": 0,
+          "correction": "none",
+          "reason": "no repeated observations: a rotational correction cannot be constrained",
+          "cross_visit_verified": false
+        },
+        "without_period": {
+          "correction": "season_offsets",
+          "reason": "no significant variability between visits within observing seasons"
+        }
+      },
+      "explanation": "Applied correction 'season_offsets' meets the support criteria; without repeated observations: 'none' (no repeated observations: a rotational correction cannot be constrained); without rotation period: 'season_offsets'."
+    },
+    {
+      "id": "C6",
+      "name": "Confidence decreases when S vs D is not distinguishable",
+      "result": "PASS",
+      "evidence": {
+        "baseline_confidence": "Low",
+        "reported_confidence": "Low",
+        "baseline_s_vs_d": {
+          "delta_deviance_D_minus_S": -13.895896850450143,
+          "distinguished": true,
+          "favoured": "D-type"
+        },
+        "baseline_without_prior": true,
+        "no_1um_region": {
+          "confidence": "Low",
+          "reasons": [
+            "best complex C-complex vs runner-up X-complex: delta score 0.9 (scaled deviance)",
+            "1-um band region (<1.1 um) not covered"
+          ],
+          "s_vs_d": {
+            "delta_deviance_D_minus_S": 2.1659411016460304,
+            "distinguished": false,
+            "favoured": "S-complex"
+          },
+          "top_complex": "C-complex",
+          "s_d_question_relevant": true
+        },
+        "errors_x4": {
+          "confidence": "Low",
+          "reasons": [
+            "best complex C-complex vs runner-up X-complex: delta score 0.0 (scaled deviance)"
+          ],
+          "s_vs_d": {
+            "delta_deviance_D_minus_S": 2.38423915534901,
+            "distinguished": false,
+            "favoured": "S-complex"
+          }
+        }
+      },
+      "explanation": "Baseline confidence Low (classifier; reported Low); without the 1-um region -> Low; with errors x4 -> Low."
+    },
+    {
+      "id": "C7",
+      "name": "Most probable complex matches the reference",
+      "result": "INCONCLUSIVE",
+      "evidence": {
+        "reference_complex": "D-type",
+        "reference_class": "D",
+        "top_complex": "D-type",
+        "top_class": "D",
+        "reference_complex_probability": 0.7416910307945864,
+        "reference_complex_rank": 1,
+        "confidence": "Low",
+        "ranking_top5": [
+          [
+            1,
+            "D",
+            74.17
+          ],
+          [
+            2,
+            "T",
+            15.47
+          ],
+          [
+            3,
+            "Xk",
+            3.18
+          ],
+          [
+            4,
+            "X",
+            3.13
+          ],
+          [
+            5,
+            "Cgh",
+            0.94
+          ]
+        ],
+        "deviance_gap_scaled": 3.134871490282226,
+        "distinguished_threshold": 6.0,
+        "saturation_limit": {
+          "n_points": 56,
+          "n_saturated": 0,
+          "fraction": 0.0,
+          "limit": 0.2,
+          "saturation_limited": false
+        }
+      },
+      "explanation": "Most probable complex D-type (74.2%), reference D-type at rank 1; reference best by deviance; gap to the next complex T-type: 3.1 (distinguished at >= 6); confidence Low."
+    },
+    {
+      "id": "C8",
+      "name": "No target-specific information in the classifier",
+      "result": "PASS",
+      "evidence": {
+        "files_scanned": [
+          "src/classification",
+          "src/preprocessing",
+          "src/integration/spectrum_analysis.py",
+          "src/extraction",
+          "src/physical"
+        ],
+        "target_specific_code": [],
+        "classify_parameters": [
+          "refl",
+          "value_col",
+          "err_col",
+          "likelihood",
+          "bin_to_reference_grid",
+          "group_col",
+          "slope_sys_per_um",
+          "band_evidence",
+          "slope_mode",
+          "prior"
+        ],
+        "forbidden_parameters": []
+      },
+      "explanation": "No target names, reference taxonomies or validation files in the analysis/classification code."
+    },
+    {
+      "id": "C9",
+      "name": "Most probable class matches the reference class",
+      "result": "INCONCLUSIVE",
+      "evidence": {
+        "reference_class": "D",
+        "top_class": "D",
+        "top_label": "D",
+        "ranking_top5": [
+          [
+            1,
+            "D",
+            74.17
+          ],
+          [
+            2,
+            "T",
+            15.47
+          ],
+          [
+            3,
+            "Xk",
+            3.18
+          ],
+          [
+            4,
+            "X",
+            3.13
+          ],
+          [
+            5,
+            "Cgh",
+            0.94
+          ]
+        ],
+        "distinguished_threshold": 10.0,
+        "deviance_gap_scaled": 3.134871490282226
+      },
+      "explanation": "Most probable class D; reference class first; gap to the next class T: 3.1 (distinguished at >= 10)."
+    }
+  ]
+}
