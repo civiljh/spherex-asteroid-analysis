@@ -5,6 +5,9 @@ Research software that finds asteroids in NASA SPHEREx spectral images, extracts
 spectral-type and mineral candidates, estimates diameter, absolute magnitude H and
 geometric albedo, and links mass and density from dynamical measurements.
 
+This analysis program was developed while building **ApogeeX**, team Apogee's project for
+NASA Space Apps Seoul 2026, which received the **Rising Star Recognition**.
+
 Principles enforced in code:
 - Observed SPHEREx data first. Synthetic data is labelled `SIMULATED` and kept in separate files and databases.
 - No invented values. Missing results are `N/A`, `Unknown`, `Insufficient Data`, `H unavailable`, or
