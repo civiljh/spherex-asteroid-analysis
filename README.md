@@ -99,3 +99,37 @@ plots. Integrated results are stored in `outputs/asteroids.sqlite`.
 Documentation: [docs/INSTALL.md](docs/INSTALL.md), [docs/DATA_ACCESS.md](docs/DATA_ACCESS.md),
 [docs/METHODS.md](docs/METHODS.md) (science, assumptions, limitations), and
 [docs/STAGE_STATUS.md](docs/STAGE_STATUS.md) (what is verified against real data).
+
+## Acknowledgments
+
+This publication makes use of data products from the Spectro-Photometer for the History of the Universe, Epoch
+of Reionization and Ices Explorer (SPHEREx), which is a joint project of the Jet Propulsion Laboratory and the
+California Institute of Technology, and is funded by the National Aeronautics and Space Administration.
+
+This research has made use of the NASA/IPAC Infrared Science Archive, which is funded by the National
+Aeronautics and Space Administration and operated by the California Institute of Technology.
+
+This publication makes use of data products from the Wide-field Infrared Survey Explorer, which is a joint
+project of the University of California, Los Angeles, and the Jet Propulsion Laboratory/California Institute
+of Technology, and NEOWISE, which is a project of the Jet Propulsion Laboratory/California Institute of
+Technology. WISE and NEOWISE are funded by the National Aeronautics and Space Administration.
+
+This research has made use of NASA's Jet Propulsion Laboratory (JPL) Horizons ephemeris system and Small-Body
+Database, provided by the JPL Solar System Dynamics Group.
+
+This research has made use of data and/or services provided by the International Astronomical Union's Minor
+Planet Center.
+
+This work has made use of data from the European Space Agency (ESA) mission Gaia
+(https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC,
+https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the DPAC has been provided by national
+institutions, in particular the institutions participating in the Gaia Multilateral Agreement.
+
+This work makes use of near-infrared asteroid spectra compiled by DeMeo et al. (2009) from the MIT Small
+Main-Belt Asteroid Spectroscopic Survey (SMASS) and the MIT-Hawaii Near-Earth Object Spectroscopic Survey
+(MITHNEOS), obtained with SpeX at the NASA Infrared Telescope Facility, which is operated by the University of
+Hawaiʻi under contract with the National Aeronautics and Space Administration.
+
+The list of bright solar-analog stars is taken from Marsset et al. (2020), ApJS 247, 73.
+
+**This project is not affiliated with or endorsed by NASA.**
