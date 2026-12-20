@@ -133,3 +133,12 @@ Hawaiʻi under contract with the National Aeronautics and Space Administration.
 The list of bright solar-analog stars is taken from Marsset et al. (2020), ApJS 247, 73.
 
 **This project is not affiliated with or endorsed by NASA.**
+
+## Author
+
+Developed and maintained by **Jiho Lee**.
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
