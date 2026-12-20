@@ -136,7 +136,7 @@ The list of bright solar-analog stars is taken from Marsset et al. (2020), ApJS 
 
 ## Author
 
-Developed and maintained by **Jiho Lee**.
+Developed and maintained by **JIHO LEE**.
 
 ## License
 
